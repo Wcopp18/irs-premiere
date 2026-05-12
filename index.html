@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IRS — Red Carpet Premiere | The Black Ledger Theater Miami</title>
+  <meta name="description" content="The official world premiere of IRS — Death &amp; Taxes Are Inevitable. July 3, 2026 at The Black Ledger Theater, Miami.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Special+Elite&family=Nosifer&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="grain"></div>
+  <div class="vignette"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ========================= NAV ========================= -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__logo">
+      <span class="logo-text" data-text="IRS">IRS</span>
+    </a>
+    <nav class="nav__links">
+      <a href="#hero" class="nav__link">HOME</a>
+      <a href="#premiere" class="nav__link">PREMIERE</a>
+      <a href="#cast" class="nav__link">CAST</a>
+      <a href="#gallery" class="nav__link">POSTERS</a>
+      <a href="#experience" class="nav__link">EXPERIENCE</a>
+      <a href="#portfolio" class="nav__link">PORTFOLIO</a>
+      <a href="#pitch" class="nav__link">PITCH</a>
+      <a href="#press" class="nav__link">PRESS</a>
+    </nav>
+    <a href="#tickets" class="nav__cta">GET TICKETS</a>
+    <button class="nav__burger" id="navBurger" aria-label="Menu">☰</button>
+  </header>
+
+  <!-- ========================= HERO ========================= -->
+  <section id="hero" class="hero">
+    <div class="hero__bg">
+      <div class="hero__bg-pulse"></div>
+      <div class="hero__fire" aria-hidden="true">
+        <div class="hero__fire-base"></div>
+        <div class="hero__fire-mid"></div>
+        <span class="flame" style="--fx:8%;  --fw:140px; --fh:240px; --fdur:1.4s; --fdelay:0s;"></span>
+        <span class="flame" style="--fx:24%; --fw:180px; --fh:300px; --fdur:1.7s; --fdelay:0.3s;"></span>
+        <span class="flame" style="--fx:42%; --fw:220px; --fh:360px; --fdur:1.5s; --fdelay:0.6s;"></span>
+        <span class="flame" style="--fx:60%; --fw:200px; --fh:330px; --fdur:1.8s; --fdelay:0.2s;"></span>
+        <span class="flame" style="--fx:78%; --fw:170px; --fh:280px; --fdur:1.6s; --fdelay:0.5s;"></span>
+        <span class="flame" style="--fx:92%; --fw:140px; --fh:240px; --fdur:1.3s; --fdelay:0.8s;"></span>
+        <span class="ember" style="--x:4%;  --drift:30px;  --size:4px; --delay:0s;   --dur:9s;"></span>
+        <span class="ember" style="--x:11%; --drift:-20px; --size:6px; --delay:2.4s; --dur:11s;"></span>
+        <span class="ember" style="--x:18%; --drift:25px;  --size:3px; --delay:4.1s; --dur:8s;"></span>
+        <span class="ember" style="--x:26%; --drift:-35px; --size:5px; --delay:1.2s; --dur:10s;"></span>
+        <span class="ember" style="--x:34%; --drift:40px;  --size:4px; --delay:3.7s; --dur:12s;"></span>
+        <span class="ember" style="--x:42%; --drift:-25px; --size:7px; --delay:5.5s; --dur:9s;"></span>
+        <span class="ember" style="--x:50%; --drift:15px;  --size:3px; --delay:0.5s; --dur:8s;"></span>
+        <span class="ember" style="--x:58%; --drift:-30px; --size:5px; --delay:2.9s; --dur:11s;"></span>
+        <span class="ember" style="--x:66%; --drift:35px;  --size:4px; --delay:4.7s; --dur:7s;"></span>
+        <span class="ember" style="--x:74%; --drift:-20px; --size:6px; --delay:1.8s; --dur:10s;"></span>
+        <span class="ember" style="--x:82%; --drift:25px;  --size:3px; --delay:3.2s; --dur:12s;"></span>
+        <span class="ember" style="--x:90%; --drift:-30px; --size:5px; --delay:5.1s; --dur:9s;"></span>
+        <span class="ember" style="--x:96%; --drift:15px;  --size:4px; --delay:0.8s; --dur:8s;"></span>
+      </div>
+    </div>
+
+    <div class="hero__container">
+      <button class="carousel-arrow carousel-arrow--left" id="prevCard" aria-label="Previous">
+        <span>‹</span>
+      </button>
+
+      <div class="hero__cards" id="heroCards">
+        <div class="hero__card hero__card--side flicker-card" data-index="0">
+          <img src="Post1.png" alt="IRS Social Media Post">
+        </div>
+        <div class="hero__card hero__card--center flicker-card" data-index="1">
+          <img src="Cover%20image.png" alt="IRS Featured Movie Poster">
+        </div>
+        <div class="hero__card hero__card--side flicker-card" data-index="2">
+          <img src="CoverImage2.png" alt="IRS Red Carpet Invitation">
+        </div>
+      </div>
+
+      <button class="carousel-arrow carousel-arrow--right" id="nextCard" aria-label="Next">
+        <span>›</span>
+      </button>
+    </div>
+
+    <div class="hero__bottom">
+      <p class="hero__tagline">
+        <span class="tagline-deco">✦</span>
+        <span class="tagline-text">DEATH &amp; TAXES ARE INEVITABLE</span>
+        <span class="tagline-deco">✦</span>
+      </p>
+      <div class="hero__ctas">
+        <a href="#tickets" class="btn btn--primary">ENTER THE PREMIERE</a>
+        <a href="#trailer" class="btn btn--secondary"><span class="btn-icon">▶</span> WATCH TRAILER</a>
+      </div>
+      <p class="hero__date-stamp">JULY 3, 2026 · THE BLACK LEDGER THEATER · MIAMI</p>
+    </div>
+
+    <div class="scroll-hint">
+      <span>SCROLL</span>
+      <div class="scroll-hint__line"></div>
+    </div>
+  </section>
+
+  <!-- ========================= MARQUEE ========================= -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>FINAL NOTICE</span><span class="marquee__dot">●</span>
+      <span>DEATH &amp; TAXES ARE INEVITABLE</span><span class="marquee__dot">●</span>
+      <span>JULY 3 · MIAMI</span><span class="marquee__dot">●</span>
+      <span>RED CARPET PREMIERE</span><span class="marquee__dot">●</span>
+      <span>FINAL NOTICE</span><span class="marquee__dot">●</span>
+      <span>DEATH &amp; TAXES ARE INEVITABLE</span><span class="marquee__dot">●</span>
+      <span>JULY 3 · MIAMI</span><span class="marquee__dot">●</span>
+      <span>RED CARPET PREMIERE</span><span class="marquee__dot">●</span>
+    </div>
+  </div>
+
+  <!-- ========================= PREMIERE ========================= -->
+  <section id="premiere" class="section premiere">
+    <div class="section__inner">
+      <p class="section__eyebrow">AN EXCLUSIVE INVITATION</p>
+      <h2 class="section__title reveal">THE PREMIERE</h2>
+      <p class="section__lead reveal">
+        On Friday, July 3, 2026, the doors of The Black Ledger Theater open for one night only —
+        the world premiere of <em>IRS</em>, the most anticipated tropical-horror release of the summer.
+        Five thousand guests. One red carpet. The night before the rest of the country finds out.
+      </p>
+
+      <div class="info-grid">
+        <div class="info-card flicker-card reveal">
+          <p class="info-card__label">DATE</p>
+          <p class="info-card__value">JULY 3</p>
+          <p class="info-card__sub">2026 · FRIDAY</p>
+        </div>
+        <div class="info-card flicker-card reveal">
+          <p class="info-card__label">DOORS</p>
+          <p class="info-card__value">6:00 PM</p>
+          <p class="info-card__sub">SCREENING AT 8</p>
+        </div>
+        <div class="info-card flicker-card reveal">
+          <p class="info-card__label">VENUE</p>
+          <p class="info-card__value">BLACK LEDGER</p>
+          <p class="info-card__sub">MIAMI · 5,000 CAP</p>
+        </div>
+        <div class="info-card flicker-card reveal">
+          <p class="info-card__label">DRESS</p>
+          <p class="info-card__value">FORMAL</p>
+          <p class="info-card__sub">BLACK · GOLD · RED</p>
+        </div>
+      </div>
+
+      <div class="countdown reveal" id="countdown">
+        <div class="countdown__item"><span class="countdown__num" id="cdDays">--</span><span class="countdown__label">DAYS</span></div>
+        <div class="countdown__sep">:</div>
+        <div class="countdown__item"><span class="countdown__num" id="cdHours">--</span><span class="countdown__label">HOURS</span></div>
+        <div class="countdown__sep">:</div>
+        <div class="countdown__item"><span class="countdown__num" id="cdMins">--</span><span class="countdown__label">MINUTES</span></div>
+        <div class="countdown__sep">:</div>
+        <div class="countdown__item"><span class="countdown__num" id="cdSecs">--</span><span class="countdown__label">SECONDS</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CAST ========================= -->
+  <section id="cast" class="section cast">
+    <div class="section__inner">
+      <p class="section__eyebrow">THE PEOPLE BEHIND THE FILE</p>
+      <h2 class="section__title reveal">THE CAST</h2>
+      <p class="section__lead reveal">
+        Hover over each name to read their dossier. Some are auditors. One is the auditor.
+      </p>
+
+      <div class="cast-grid">
+
+        <div class="cast-card cast-card--will flicker-card reveal">
+          <div class="cast-card__inner">
+            <div class="cast-card__front">
+              <p class="cast-card__role">LEAD · AUDITOR</p>
+              <h3 class="cast-card__name">WILL<br>COPPOLA</h3>
+              <p class="cast-card__hover">HOVER FOR DOSSIER →</p>
+            </div>
+            <div class="cast-card__back">
+              <p>Lead actor and co-producer. Coppola's screen presence — equal parts everyman and quiet intensity — anchors the film's central trio. The IRS premiere marks his first major theatrical release.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cast-card cast-card--margot flicker-card reveal">
+          <div class="cast-card__inner">
+            <div class="cast-card__front">
+              <p class="cast-card__role">CO-LEAD · AUDITOR</p>
+              <h3 class="cast-card__name">MARGOT<br>ROBBIE</h3>
+              <p class="cast-card__hover">HOVER FOR DOSSIER →</p>
+            </div>
+            <div class="cast-card__back">
+              <p>Academy Award-nominated star of <em>I, Tonya</em>, <em>Bombshell</em>, and <em>Barbie</em>. Plays an auditor whose professional skepticism becomes her best survival tool.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cast-card cast-card--doug flicker-card reveal cast-card--villain">
+          <div class="cast-card__inner">
+            <div class="cast-card__front">
+              <p class="cast-card__role">ANTAGONIST</p>
+              <h3 class="cast-card__name">DOUG<br>TORGERSON</h3>
+              <p class="cast-card__hover">HOVER FOR DOSSIER →</p>
+            </div>
+            <div class="cast-card__back">
+              <p>The wealthy expatriate businessman whose fake-luxurious villa is the trap. Critics are already comparing his quiet menace to early Christoph Waltz.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cast-card cast-card--kevin flicker-card reveal">
+          <div class="cast-card__inner">
+            <div class="cast-card__front">
+              <p class="cast-card__role">SUPPORTING</p>
+              <h3 class="cast-card__name">KEVIN<br>HART</h3>
+              <p class="cast-card__hover">HOVER FOR DOSSIER →</p>
+            </div>
+            <div class="cast-card__back">
+              <p>The unsettling neighbor. A rare dramatic-leaning role for one of Hollywood's highest-grossing comedians, weaponizing his familiarity to make the turn that much sharper.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cast-card cast-card--jack flicker-card reveal cast-card--vip">
+          <div class="cast-card__inner">
+            <div class="cast-card__front">
+              <p class="cast-card__role">VIP GUEST</p>
+              <h3 class="cast-card__name">JACK<br>NICHOLSON</h3>
+              <p class="cast-card__hover">HOVER FOR DOSSIER →</p>
+            </div>
+            <div class="cast-card__back">
+              <p>Three-time Academy Award winner. A defining figure of American horror cinema through <em>The Shining</em> and <em>The Witches of Eastwick</em> — his presence is a passing of the torch.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cast-card cast-card--dwayne flicker-card reveal cast-card--vip">
+          <div class="cast-card__inner">
+            <div class="cast-card__front">
+              <p class="cast-card__role">VIP GUEST</p>
+              <h3 class="cast-card__name">DWAYNE<br>JOHNSON</h3>
+              <p class="cast-card__hover">HOVER FOR DOSSIER →</p>
+            </div>
+            <div class="cast-card__back">
+              <p>The highest-paid actor in Hollywood and one of the most-followed personalities on Instagram. His attendance drives a significant share of premiere social impressions.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= TRAILER ========================= -->
+  <section id="trailer" class="section trailer">
+    <div class="section__inner">
+      <p class="section__eyebrow">THE FIRST LOOK</p>
+      <h2 class="section__title reveal">THE TRAILER</h2>
+
+      <div class="trailer__frame reveal">
+        <div class="trailer__placeholder">
+          <div class="trailer__static"></div>
+          <div class="trailer__content">
+            <p class="trailer__signal">⚠ INCOMING TRANSMISSION</p>
+            <h3 class="trailer__heading">TRAILER<br>DROPS SOON</h3>
+            <p class="trailer__sub">Stay close. The audit begins shortly.</p>
+            <button class="btn btn--ghost trailer__notify">NOTIFY ME →</button>
+          </div>
+        </div>
+      </div>
+
+      <p class="trailer__note reveal">
+        The official <em>IRS</em> trailer will be embedded here ahead of the premiere.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========================= GALLERY ========================= -->
+  <section id="gallery" class="section gallery">
+    <div class="section__inner">
+      <p class="section__eyebrow">THE CAMPAIGN</p>
+      <h2 class="section__title reveal">GALLERY</h2>
+      <p class="section__lead reveal">
+        Posters, premiere art, and social campaign assets. Hover any card.
+      </p>
+
+      <div class="gallery-grid">
+        <div class="gallery-item flicker-card reveal">
+          <img src="Cover%20image.png" alt="IRS Adult Audience Poster">
+          <div class="gallery-item__caption">
+            <p class="gallery-item__role">ADULT POSTER</p>
+            <p class="gallery-item__title">EVERY EMPIRE PAYS ITS DEBT</p>
+          </div>
+        </div>
+        <div class="gallery-item flicker-card reveal">
+          <img src="CoverImage2.png" alt="IRS VIP Invitation">
+          <div class="gallery-item__caption">
+            <p class="gallery-item__role">VIP POSTER</p>
+            <p class="gallery-item__title">AN INVITATION YOU CAN'T DECLINE</p>
+          </div>
+        </div>
+        <div class="gallery-item flicker-card reveal">
+          <img src="Teen.png" alt="IRS Teen Audience Poster">
+          <div class="gallery-item__caption">
+            <p class="gallery-item__role">TEEN POSTER</p>
+            <p class="gallery-item__title">PARADISE WAS THE TRAP</p>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item--phone reveal">
+          <img src="Post1.png" alt="IRS Social Media Post">
+          <div class="gallery-item__caption">
+            <p class="gallery-item__role">SOCIAL · INSTAGRAM</p>
+            <p class="gallery-item__title">THE AUDIT BEGINS ON THE RED CARPET</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= EXPERIENCE / FLOOR PLAN ========================= -->
+  <section id="experience" class="section experience">
+    <div class="section__inner">
+      <p class="section__eyebrow">INSIDE THE BLACK LEDGER</p>
+      <h2 class="section__title reveal">THE EXPERIENCE</h2>
+      <p class="section__lead reveal">
+        A red carpet, an immersive Cambodian-villa lobby installation, a cinematic screening,
+        and a rooftop after-party until midnight. Walk the floor.
+      </p>
+
+      <div class="floorplan-wrap reveal">
+        <img src="Floorplan.png" alt="IRS Premiere Venue Floor Plan" class="floorplan-img flicker-card">
+      </div>
+
+      <div class="experience-grid">
+        <div class="exp-card flicker-card reveal">
+          <p class="exp-card__tag">VIP EXPERIENCE</p>
+          <ul class="exp-card__list">
+            <li>Dedicated arrival lane — no wait time</li>
+            <li>Press corral &amp; red-carpet hits</li>
+            <li>Second-floor private lounge with cast</li>
+            <li>Hosted premium open bar</li>
+            <li>Reserved center-orchestra seating</li>
+            <li>First access to rooftop after-party</li>
+          </ul>
+        </div>
+        <div class="exp-card flicker-card reveal">
+          <p class="exp-card__tag">GENERAL ADMISSION</p>
+          <ul class="exp-card__list">
+            <li>Branded program + sponsor swag bag</li>
+            <li>"FINAL NOTICE" mock-IRS letter prop</li>
+            <li>Complimentary first drink at lobby bar</li>
+            <li>Open seating in rear orchestra &amp; balcony</li>
+            <li>Rooftop after-party access after VIP clear</li>
+            <li>Access to merch booth &amp; photo ops</li>
+          </ul>
+        </div>
+        <div class="exp-card flicker-card reveal">
+          <p class="exp-card__tag">ATMOSPHERE</p>
+          <ul class="exp-card__list">
+            <li>Lobby transformed into Cambodian villa</li>
+            <li>Linen drapes, palm fronds, infinity-pool projection</li>
+            <li>Custom score loop (volume: conversational)</li>
+            <li>Scent design: coconut, salt air, old paper</li>
+            <li>Lighting: amber + turquoise, cinematic low</li>
+            <li>One degree of wrong</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="schedule reveal">
+        <h3 class="schedule__title">RUN OF SHOW</h3>
+        <ol class="schedule__list">
+          <li><span class="schedule__time">6:00 PM</span><span class="schedule__what">Doors open · red carpet arrivals · pre-screening reception</span></li>
+          <li><span class="schedule__time">7:30 PM</span><span class="schedule__what">VIP &amp; talent move to auditorium</span></li>
+          <li><span class="schedule__time">7:45 PM</span><span class="schedule__what">GA called to seating</span></li>
+          <li><span class="schedule__time">8:00 PM</span><span class="schedule__what">Director &amp; cast intro · lights down</span></li>
+          <li><span class="schedule__time">8:05 PM</span><span class="schedule__what">Screening begins (~115 min)</span></li>
+          <li><span class="schedule__time">10:00 PM</span><span class="schedule__what">Cast Q&amp;A on stage</span></li>
+          <li><span class="schedule__time">10:30 PM</span><span class="schedule__what">Rooftop after-party opens</span></li>
+          <li><span class="schedule__time">12:00 AM</span><span class="schedule__what">Event concludes</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= PORTFOLIO / CAMPAIGN ========================= -->
+  <section id="portfolio" class="section portfolio">
+    <div class="section__inner">
+      <p class="section__eyebrow">THE FULL CAMPAIGN</p>
+      <h2 class="section__title reveal">MARKETING PORTFOLIO</h2>
+      <p class="section__lead reveal">
+        Five integrated components — every deliverable from the assignment, in full.
+      </p>
+
+      <!-- ===== Component 01: Social Media Campaign ===== -->
+      <article class="component reveal">
+        <header class="component__header">
+          <span class="component__num">01</span>
+          <div>
+            <p class="component__tag">COMPONENT ONE</p>
+            <h3 class="component__title">SOCIAL MEDIA CAMPAIGN</h3>
+          </div>
+        </header>
+        <figure class="component__visual">
+          <img src="Post1.png" alt="IRS Instagram social media post mockup">
+          <figcaption>Post1.png — primary Instagram launch post</figcaption>
+        </figure>
+        <div class="component__body">
+          <div class="component__col">
+            <h4 class="component__h4">PLATFORM CHOICE</h4>
+            <p><strong>Instagram</strong> — anchor platform, with cross-posting to TikTok and Snapchat.</p>
+
+            <h4 class="component__h4">WHY INSTAGRAM</h4>
+            <p>Instagram is the right anchor because Gen Z and younger Millennials use it as their default discovery feed for entertainment, nightlife, and event content. The platform is visual-first, supports the full funnel a movie premiere needs (feed posts for the announcement, Stories for daily countdown content, Reels for behind-the-scenes teaser clips, link-in-bio for tickets), and lets paid spend land precisely on horror fans in the Miami metro through geo + interest targeting.</p>
+
+            <h4 class="component__h4">CAPTION</h4>
+            <blockquote class="component__quote">
+              The audit begins on the red carpet.<br><br>
+              Join us for the official premiere of <em>IRS</em> at The Black Ledger Theater, Miami — July 3rd, the night before the nation finds out that <em>Death &amp; Taxes Are Inevitable</em>.<br><br>
+              🎟 Limited red-carpet seating. Press passes available via DM.
+            </blockquote>
+          </div>
+          <div class="component__col">
+            <h4 class="component__h4">HASHTAG SET</h4>
+            <div class="tag-cloud">
+              <span class="tag tag--brand">#IRSFilm</span>
+              <span class="tag tag--brand">#DeathAndTaxes</span>
+              <span class="tag tag--brand">#TheBlackLedger</span>
+              <span class="tag">#RedCarpetPremiere</span>
+              <span class="tag">#MoviePremiere2026</span>
+              <span class="tag">#FilmPremiere</span>
+              <span class="tag">#HorrorMovies</span>
+              <span class="tag">#HorrorCommunity</span>
+              <span class="tag">#NewHorror</span>
+              <span class="tag">#SummerHorror</span>
+              <span class="tag">#PsychologicalThriller</span>
+              <span class="tag">#MiamiEvents</span>
+              <span class="tag">#MiamiNights</span>
+              <span class="tag">#ThingsToDoMiami</span>
+              <span class="tag">#FilmTok</span>
+              <span class="tag">#MovieTok</span>
+              <span class="tag">#A24Vibes</span>
+            </div>
+
+            <h4 class="component__h4">TARGET AUDIENCE REASONING</h4>
+            <p>Built for a Gen Z and younger Millennial audience (18-30) who actively follow new horror releases, treat film premieres as a social event, and live in or visit the Miami metro. The dark theater entrance with red carpet and gold accents reads instantly as "premium event you want to be at" — speaking to the FOMO instinct that drives event attendance for this age group. The countdown framing ("July 3rd — before the July 4th release") taps the Gen Z behavior of treating early access as social currency. Hashtags blend horror-community discovery with Miami-local geo-tags so both genre fans nationally and Miami event-goers locally surface the post organically.</p>
+
+            <p class="component__visual-link">↗ Visual asset: <strong>Post1.png</strong> — see Hero carousel and Posters gallery</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== Component 02: Event Posters ===== -->
+      <article class="component reveal">
+        <header class="component__header">
+          <span class="component__num">02</span>
+          <div>
+            <p class="component__tag">COMPONENT TWO</p>
+            <h3 class="component__title">EVENT POSTERS</h3>
+          </div>
+        </header>
+        <div class="component__body component__body--three">
+          <div class="component__col">
+            <figure class="component__visual component__visual--poster">
+              <img src="Teen.png" alt="IRS Teen Audience Poster">
+            </figure>
+            <p class="component__role">POSTER 01 · TEEN AUDIENCE</p>
+            <h4 class="component__poster-title">PARADISE WAS THE TRAP.<br><span>Some vacations don't end.</span></h4>
+            <p>Targets the 18-22 viewer — late high-school and college-age horror fans who discover movies through TikTok, group chats, and viral poster art. The "trapped tourists" hook and unsettling wide-eyed reaction shot is the kind of image that gets screenshotted and re-shared on FilmTok. The tropical setting differentiates <em>IRS</em> from the haunted-house horror cycle currently dominating the genre.</p>
+          </div>
+          <div class="component__col">
+            <figure class="component__visual component__visual--poster">
+              <img src="Cover%20image.png" alt="IRS Adult Audience Poster">
+            </figure>
+            <p class="component__role">POSTER 02 · ADULT AUDIENCE</p>
+            <h4 class="component__poster-title">EVERY EMPIRE PAYS ITS DEBT.<br><span>A new chapter in tropical horror.</span></h4>
+            <p>Built for the 25-40 prestige-horror viewer — the audience that turned out for <em>Get Out</em>, <em>The Menu</em>, <em>Parasite</em>, and <em>Saltburn</em>. The composition is restrained: the villa, the empty pool, the suited figure on the balcony. It rewards close looking and signals thematic weight beyond jump scares. This is the poster that gets featured in <em>Letterboxd</em> lists and prestige-film newsletters.</p>
+          </div>
+          <div class="component__col">
+            <figure class="component__visual component__visual--poster">
+              <img src="CoverImage2.png" alt="IRS VIP / Premium Poster">
+            </figure>
+            <p class="component__role">POSTER 03 · VIP / PREMIUM</p>
+            <h4 class="component__poster-title">AN INVITATION YOU CAN'T DECLINE.<br><span>By invitation only.</span></h4>
+            <p>Targets industry guests, press, sponsors, and VIP ticket holders — people who don't need to be sold on the film, but need to feel that attending the premiere itself is the prize. The aesthetic deliberately mimics luxury fashion advertising rather than horror movie marketing. Lives inside the press kit, in industry Slack channels, and as printed signage in the lobby on premiere night.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== Component 03: Press Kit ===== -->
+      <article class="component reveal">
+        <header class="component__header">
+          <span class="component__num">03</span>
+          <div>
+            <p class="component__tag">COMPONENT THREE</p>
+            <h3 class="component__title">PRESS KIT &amp; MEDIA PACKET</h3>
+          </div>
+        </header>
+        <figure class="component__visual">
+          <img src="CoverImage2.png" alt="IRS Press Kit Cover">
+          <figcaption>CoverImage2.png — Press kit / Media packet cover</figcaption>
+        </figure>
+        <div class="component__body">
+          <div class="component__col">
+            <h4 class="component__h4">EVENT OVERVIEW</h4>
+            <p>On Friday, July 3, 2026, <strong>The Black Ledger Theater</strong> in downtown Miami will host the official red-carpet premiere of <em>IRS</em>, the year's most anticipated tropical-horror release. Doors open at 6:00 PM, the screening begins at 8:00 PM, with an exclusive after-party at the venue's rooftop lounge running until midnight. The premiere will host the full principal cast, invited press, sponsors, and a 5,000-guest VIP list, the night before the film's nationwide theatrical release on July 4.</p>
+
+            <h4 class="component__h4">PRESS RELEASE</h4>
+            <div class="press-release">
+              <p class="press-release__meta">FOR IMMEDIATE RELEASE · Contact: press@irsfilm.com · (305) 555-0173</p>
+              <h5 class="press-release__head"><em>IRS</em> TO HOLD WORLD PREMIERE AT MIAMI'S BLACK LEDGER THEATER ON JULY 3, 2026</h5>
+              <p class="press-release__sub">Tropical horror-thriller debuts the night before its nationwide release</p>
+              <p><strong>MIAMI, FL —</strong> The producers of the upcoming horror film <em>IRS</em> today announced that the film's world premiere will take place on Friday, July 3, 2026, at The Black Ledger Theater in downtown Miami. The red-carpet event will host the film's full principal cast, invited press, and a 5,000-guest audience the evening before the film opens in theaters nationwide on July 4.</p>
+              <p>Starring <strong>Will Coppola</strong>, <em>IRS</em> follows three IRS auditors whose Cambodian beach vacation takes a sinister turn when they accept the hospitality of a wealthy stranger who, it turns out, has reasons of his own to despise the agency they work for. The film co-stars <strong>Margot Robbie</strong>, <strong>Kevin Hart</strong>, and <strong>Doug Torgerson</strong> as the enigmatic host, with special on-stage appearances at the premiere from VIP guests <strong>Jack Nicholson</strong> and <strong>Dwayne Johnson</strong>.</p>
+              <p>"<em>IRS</em> is the kind of film that earns its premiere," said the production team. "Miami in July is the perfect backdrop for a story about paradise turning sinister."</p>
+              <p>The Black Ledger Theater, a 5,000-capacity restored Art Deco landmark, will be transformed for the night with a full red-carpet arrival, an immersive lobby installation themed around the film's Cambodian villa setting, and a rooftop after-party featuring a curated soundtrack of the film's score.</p>
+              <p>Tickets are by invitation only. Press credential requests should be directed to press@irsfilm.com. <em>IRS</em> opens nationwide on Saturday, July 4, 2026.</p>
+              <p class="press-release__end">###</p>
+            </div>
+          </div>
+          <div class="component__col">
+            <h4 class="component__h4">TALENT &amp; GUEST BIOS</h4>
+            <p class="component__note">Six full bios are available in the <a href="#cast">CAST</a> section above (Will Coppola, Margot Robbie, Kevin Hart, Doug Torgerson, Jack Nicholson, Dwayne Johnson). Hover any cast card to read the full dossier.</p>
+
+            <h4 class="component__h4">SPONSOR PITCH</h4>
+            <p><em>IRS</em> is more than a film — it's a culturally-timed event built around one of the most identifiable American institutions and one of the most universal anxieties: taxes, money, and what we owe. The July 3 premiere and July 4 wide release stake a claim on the holiday weekend, positioning <em>IRS</em> as the cultural conversation of summer 2026.</p>
+            <p><strong>Sponsor opportunity highlights:</strong></p>
+            <ul class="component__list">
+              <li>5,000 in-person attendees, skewed 18-34, Miami-metro</li>
+              <li>Projected 50M+ social impressions in the 7-day window</li>
+              <li>Tier-one press: <em>Variety</em>, <em>Hollywood Reporter</em>, <em>Deadline</em>, <em>EW</em></li>
+              <li>On-site activation: red-carpet step-and-repeat, lobby branding, rooftop after-party</li>
+            </ul>
+            <p>We are seeking partners across three categories: <strong>presenting sponsor</strong> (premium spirits, automotive, or fashion), <strong>hospitality sponsor</strong> (luxury hotel or rideshare), and <strong>content sponsor</strong> (streaming, music, or gaming).</p>
+
+            <h4 class="component__h4">CONTACT</h4>
+            <p class="component__note">Full contact stack is in the <a href="#press">PRESS</a> section below.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== Component 04: Influencer Partnership ===== -->
+      <article class="component reveal">
+        <header class="component__header">
+          <span class="component__num">04</span>
+          <div>
+            <p class="component__tag">COMPONENT FOUR</p>
+            <h3 class="component__title">INFLUENCER PARTNERSHIP</h3>
+          </div>
+        </header>
+        <div class="component__body component__body--with-image">
+          <div class="component__col">
+            <p class="component__role">OFFICIAL PARTNER</p>
+            <h4 class="influencer__name">CORYXKENSHIN</h4>
+            <p class="influencer__stat">18M+ subscribers · the most trusted voice in horror</p>
+
+            <h4 class="component__h4">WHY HE FITS</h4>
+            <p>CoryxKenshin commands one of the largest dedicated horror audiences online — 18M+ YouTube subscribers built on a decade of horror-game playthroughs and horror-film reactions. His viewership skews 16-28, U.S.-based, and is exactly the audience <em>IRS</em> needs to convert from "aware of the trailer" to "buying opening-weekend tickets." His content is built on authentic personal reaction — his audience trusts that what scares him is genuinely worth watching. A Cory endorsement reads as a recommendation from a trusted friend, not a paid placement. He is also brand-safe across the rest of the partnership stack.</p>
+
+            <h4 class="component__h4">PARTNERSHIP PITCH</h4>
+            <ol class="component__numbered">
+              <li><strong>Premiere attendance</strong> — Cory walks the July 3 red carpet as a featured VIP guest with a press junket interview.</li>
+              <li><strong>Three-part content series</strong> on his YouTube — trailer breakdown, premiere vlog, post-screening review.</li>
+              <li><strong>Two co-branded Instagram posts</strong> in the 14-day window leading up to release.</li>
+              <li><strong>Cameo audio drop</strong> for TikTok/Reel ad spend, positioning the film as "Cory-approved horror."</li>
+              <li><strong>Compensation:</strong> flat creator fee + revenue-share bonus tied to opening-weekend box office.</li>
+            </ol>
+
+            <h4 class="component__h4">SAMPLE SPONSORED POST · CAPTION</h4>
+            <blockquote class="component__quote">
+              POV: you got the invite to the <em>IRS</em> premiere and you're not okay 🎟️🌴<br><br>
+              Y'all already know I don't say a movie is scary unless it's actually scary. <em>IRS</em> messed me up — three IRS auditors get LOST in Cambodia and end up at this dude's beach house and… nope, I'm not spoiling it. But I'm telling you right now, July 4th, you're going.<br><br>
+              Big thank you to the <em>IRS</em> team for the invite. Comment 🌴 if you're going opening weekend.<br><br>
+              <small>Paid partnership with @irsfilmofficial.</small><br>
+              #IRSFilm #DeathAndTaxes #HorrorTok #CorysShrine
+            </blockquote>
+
+            <h4 class="component__h4">EXPECTED REACH &amp; ENGAGEMENT</h4>
+            <div class="reach-grid">
+              <div class="reach-stat"><span class="reach-stat__num">4-6M</span><span class="reach-stat__label">YouTube views (7d)</span></div>
+              <div class="reach-stat"><span class="reach-stat__num">2M+</span><span class="reach-stat__label">IG impressions</span></div>
+              <div class="reach-stat"><span class="reach-stat__num">75-120K</span><span class="reach-stat__label">tickets influenced</span></div>
+              <div class="reach-stat"><span class="reach-stat__num">$1.8-2.4M</span><span class="reach-stat__label">earned media value</span></div>
+            </div>
+          </div>
+          <div class="component__col component__col--image">
+            <div class="influencer-post">
+              <img src="Influencer%20posts.png" alt="Sample sponsored post — celebrity reaction to IRS">
+            </div>
+            <p class="component__visual-link">↗ <strong>Influencer posts.png</strong> — supporting celebrity reaction post (@therock, liked by Kevin Hart) used as additional organic amplification in the campaign window.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== Component 05: Event Experience ===== -->
+      <article class="component reveal">
+        <header class="component__header">
+          <span class="component__num">05</span>
+          <div>
+            <p class="component__tag">COMPONENT FIVE</p>
+            <h3 class="component__title">FLOOR PLAN &amp; EVENT EXPERIENCE</h3>
+          </div>
+        </header>
+        <figure class="component__visual">
+          <img src="Floorplan.png" alt="IRS Premiere Venue Floor Plan">
+          <figcaption>Floorplan.png — official venue layout, The Black Ledger Theater</figcaption>
+        </figure>
+        <div class="component__body">
+          <div class="component__col">
+            <p class="component__note">The full floor plan, VIP vs GA breakdown, décor and atmosphere notes, hour-by-hour run of show, and key touchpoints are presented in the dedicated <a href="#experience">EXPERIENCE</a> section above. That section is the deliverable for this component in full.</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ========================= PITCH (Phase 4) ========================= -->
+  <section id="pitch" class="section pitch-sec">
+    <div class="section__inner">
+      <p class="section__eyebrow">PHASE FOUR</p>
+      <h2 class="section__title reveal">FINAL PITCH</h2>
+      <p class="section__lead reveal">
+        The 3-5 minute presentation script. Every required pitch point: event concept, target audience, branding strategy, event experience, why it'll succeed.
+      </p>
+
+      <div class="pitch reveal">
+        <div class="pitch__meta">
+          <span><strong>Length:</strong> 3-5 minutes (~600 words)</span>
+          <span><strong>Tone:</strong> measured, cinematic</span>
+          <span><strong>Presented by:</strong> William Coppola</span>
+        </div>
+
+        <div class="pitch__body">
+          <p class="pitch__direction">[Open. Pause. Look at the audience.]</p>
+          <p>Death and taxes. Two things every person in this room is going to face — and tonight, I'm going to tell you about the event that turns one of them into the horror movie of the summer.</p>
+
+          <p>My event is the <strong>IRS Red Carpet Premiere</strong>. It's the world premiere of a tropical-horror film called <em>IRS</em> — the story of three IRS auditors who get lost on a Cambodian beach vacation and end up trapped in the fake-luxurious villa of a wealthy man who hates the agency they work for. The premiere takes place on <strong>Friday, July 3, 2026, at The Black Ledger Theater in Miami</strong>, the night before the film opens nationwide on the Fourth of July.</p>
+
+          <p class="pitch__direction">[Beat. Slight smile.]</p>
+          <p>Now — let's talk about who this is for.</p>
+
+          <p>The audience for <em>IRS</em> is <strong>18 to 30 years old</strong>. Gen Z and younger Millennials. They're the demographic that turned <em>Get Out</em> into a billion-dollar franchise, that pushed <em>The Menu</em> into the cultural conversation, that made <em>Saltburn</em> a TikTok phenomenon eight months after it left theaters. They live online, they treat film premieres as social events, and they reward marketing that respects their intelligence. So that's exactly what we built.</p>
+
+          <p>Our <strong>branding strategy</strong> is built on three pillars. <strong>One: the tagline — "Death &amp; Taxes Are Inevitable."</strong> It's the rare tagline that's funny, ominous, and a perfect plot summary at the same time. <strong>Two: a consistent visual identity</strong> — black, blood red, antique gold, distressed serif type. Every poster, every social post, every piece of premiere signage looks like it belongs to the same world. <strong>Three: tropical horror as a genre lane.</strong> We're not selling a haunted house. We're selling paradise turning sinister — a fresh hook in a genre that's been doing the same three things for five years.</p>
+
+          <p>Our <strong>promotion strategy</strong> runs across three channels. <strong>Instagram</strong> is the anchor, where the brand identity lives. <strong>TikTok and Snapchat</strong> carry the viral content. And <strong>CoryxKenshin</strong> — 18 million subscribers, the most trusted voice in the horror community — is our official influencer partner, walking the red carpet and dropping a three-part content series. Conservative projections put the partnership at over 50 million impressions in the seven days around the premiere.</p>
+
+          <p class="pitch__direction">[Lean in slightly.]</p>
+          <p>Now — the <strong>event experience</strong>. The Black Ledger Theater holds 5,000 guests. The lobby is fully transformed into an immersive Cambodian villa — white linen, palm fronds, an infinity-pool projection on the floor, the smell of coconut and salt air piped through the HVAC. VIPs enter through a dedicated lane straight into a second-floor lounge with the cast. General admission gets a branded swag bag with a "FINAL NOTICE" prop letter inside. The screening starts at 8 PM. After the credits, the cast returns to the stage for a Q&amp;A. Then everyone moves to the rooftop after-party — DJ, open bar, projection-mapped sunset on the back wall — until midnight.</p>
+
+          <p class="pitch__direction">[Final beat. Quiet confidence.]</p>
+          <p>So — <strong>why will this event succeed?</strong> Because every piece is integrated. The film, the venue, the city, the date, the audience, the influencer partner, the brand identity — they all reinforce each other. We're not throwing a premiere and hoping a movie sells. We're launching a movie <em>through</em> a premiere, and the premiere itself is the marketing.</p>
+
+          <p class="pitch__close"><em>IRS</em> opens July 4th. <strong>The audit begins July 3rd.</strong></p>
+          <p class="pitch__direction">[Smile. Hold eye contact. End.] Thank you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= PRESS / TICKETS ========================= -->
+  <section id="press" class="section press">
+    <div class="section__inner">
+      <div class="press-grid">
+
+        <div class="press-col reveal">
+          <p class="section__eyebrow">PRESS &amp; PARTNERSHIPS</p>
+          <h2 class="section__title section__title--small">CONTACT</h2>
+          <p class="press-lead">
+            We respond to all credentialed inquiries within 48 hours.
+            Press passes, sponsorship packets, and VIP requests are handled by separate channels below.
+          </p>
+          <ul class="contact-list">
+            <li><span class="contact-list__label">PRESS</span> press@irsfilm.com</li>
+            <li><span class="contact-list__label">SPONSORSHIP</span> partnerships@irsfilm.com</li>
+            <li><span class="contact-list__label">TALENT &amp; VIP</span> talent@irsfilm.com</li>
+            <li><span class="contact-list__label">PHONE</span> (305) 555-0173</li>
+            <li><span class="contact-list__label">MAIL</span> 1320 Ocean Drive, Miami, FL 33139</li>
+          </ul>
+        </div>
+
+        <div class="press-col reveal" id="tickets">
+          <p class="section__eyebrow">RESERVATIONS</p>
+          <h2 class="section__title section__title--small">TICKETS</h2>
+          <p class="press-lead">
+            VIP and General Admission seating is by invitation. Press credentials available on request.
+            Single-night event. No re-entry. No exceptions.
+          </p>
+          <div class="tickets-cta">
+            <a href="mailto:talent@irsfilm.com" class="btn btn--primary btn--full">REQUEST INVITATION</a>
+            <a href="mailto:press@irsfilm.com" class="btn btn--secondary btn--full">PRESS CREDENTIALS</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="about-creator reveal">
+        <p class="section__eyebrow">ABOUT THE CREATOR</p>
+        <p class="about-creator__copy">
+          This portfolio was developed by <strong>William Coppola</strong> as part of the Intro to Marketing
+          final project. Every component — from the social strategy to the floor plan — was designed to feel
+          like the work of a real-world marketing team launching a real summer film.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">IRS</span>
+        <span class="footer__sub">DEATH &amp; TAXES ARE INEVITABLE</span>
+      </div>
+      <p class="footer__copy">© 2026 IRS Film Productions. The Black Ledger Theater, Miami. All rights reserved.</p>
+      <p class="footer__final">FINAL NOTICE — JULY 3, 2026.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

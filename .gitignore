@@ -1,0 +1,23 @@
+# build artifacts
+.vercel/
+.claude/
+node_modules/
+
+# scratch / unused images
+Scene*.png
+Website template page look.png
+hf_*.png
+af4c6b70-*.png
+f333ce64-*.png
+
+# audio + docs (not part of site)
+*.WAV
+*.wav
+*.pdf
+*.PDF
+*.md
+DJI_*.WAV
+
+# vercel-specific
+vercel.json
+.vercelignore
